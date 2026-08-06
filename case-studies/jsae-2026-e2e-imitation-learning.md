@@ -1,10 +1,10 @@
 # Visual End-to-End Imitation Learning for an AI Formula Robot
 
-**Presented:** May 29, 2026, 13:55–14:15, at JSAE Forum Yokohama
+**Forum presentation:** May 29, 2026, 13:55–14:15, at JSAE Forum Yokohama
 
-**Paper:** *Autonomous Driving Control of an AI Formula Robot Based on Visual End-to-End Imitation Learning*
+**Presentation title:** *Autonomous Driving Control of an AI Formula Robot Based on Visual End-to-End Imitation Learning*
 
-**Authors:** Owen Zi-Wen Zhou, Wei Zhao, and Wenjing Cao
+**Authors (conference materials):** Owen Zi-Wen Zhou, Wei Zhao, and Wenjing Cao
 
 ## Problem
 
@@ -12,7 +12,7 @@ A modular autonomous-driving stack separates perception, path representation, an
 
 ## My contribution
 
-I worked on the visual end-to-end imitation-learning study and presented the completed work at JSAE Forum Yokohama. The paper, experimental platform, and evaluation are credited to all authors and the Sophia Control Engineering Laboratory.
+I co-authored the study, contributed to the visual end-to-end imitation-learning work, and delivered the presentation at JSAE Forum Yokohama. The study, experimental platform, and evaluation are credited to all authors and the Sophia Control Engineering Laboratory.
 
 ## Method
 
@@ -21,25 +21,14 @@ I worked on the visual end-to-end imitation-learning study and presented the com
 - Include inner/outer and clockwise/counter-clockwise laps in the collected demonstrations.
 - Train a modified ResNet-18 for 10 epochs on 22 recorded laps.
 - Predict translational and angular velocity from each camera image.
-- deploy the trained model on the robot and evaluate repeated autonomous laps;
-- compare the current end-to-end system with the modular reference pipeline used in the study.
+- Deploy the trained model on the robot and evaluate repeated autonomous laps.
+- Compare the current end-to-end system with the modular reference pipeline used in the study.
 
-## Reported comparison
+## Evidence boundary
 
-| Metric | End-to-end | Modular comparison |
-| --- | ---: | ---: |
-| Lap time | **174.13 ± 3.12 s** | 193.64 ± 6.23 s |
-| Mean trajectory error | **0.37 ± 0.05 m** | 1.11 ± 0.14 m |
-| Maximum trajectory error | **1.23 m** | 3.87 m |
-| Mean speed | **1.579 m/s** | 1.424 m/s |
+The system was evaluated over repeated laps on the controlled AI Formula course and compared with the modular reference used in the study. The public JSAE program confirms the corresponding Japanese title, date, time, and Owen Zi-Wen Zhou as presenter. The full author list, English title, method details, and comparison come from the conference materials; the result table is not reproduced here, and this portfolio makes no comparative-performance claim.
 
-In the reported outer-course counter-clockwise experiment, the robot completed stable autonomous laps without a major oscillation or course departure.
-
-## Interpretation
-
-Within the reported course, platform, and comparison configuration, the visual end-to-end controller produced smoother and faster autonomous driving than the modular reference. The result supports the feasibility of compact vision-to-control imitation learning under the robot's embedded constraints.
-
-It does not by itself establish:
+The controlled experiment does not by itself establish:
 
 - generalization to a new course or camera;
 - robustness to weather, lighting, obstacles, or other robots;
