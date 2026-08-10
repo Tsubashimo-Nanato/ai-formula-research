@@ -61,3 +61,29 @@ The current work does **not** yet isolate the effect of virtual data. Remaining 
 - Additional runs, courses, and closed-loop evaluation.
 
 Until those experiments are complete and the thesis is submitted, this page documents the method and evaluation plan rather than unpublished results.
+
+---
+
+## 日本語概要
+
+**仮題：** 閉鎖コース自動運転における YOLOP 学習を補完する仮想データ生成手法
+
+**状況：** 卒業論文を執筆中
+
+**最終確認日：** 2026年8月6日
+
+### 課題
+
+構造整合性を保つ Unity データ生成環境を閉鎖コース向けの車線認識フローに統合し、車線検出に特化したモデルが公開済み YOLOP ベースラインに対してどのような挙動を示すかを検討しています。
+
+### 本人の貢献
+
+実コースの Unity 再構成、同期した RGB 画像と車線マスクの生成、選定した仮想データとラベル付き実データの統合、車線検出向け YOLOP 派生モデルの学習・評価環境を実装しました。現在は、セグメンテーション品質、連続性、横断歩道への反応、推論時間の評価と、公開済み YOLOP／YOLOPv2 ベースラインとの比較を進めています。
+
+### 方法
+
+Unity で生成した RGB／車線マスクのペアから一部を選定し、ラベル付き実画像と組み合わせて車線検出向けモデルを学習します。ラベル付き検証セットで評価した後、1件の AI Formula 走行記録を用いて提案システム、YOLOP、YOLOPv2 を比較し、現在の試験条件で CPU 推論時間も計測します。
+
+### 根拠と範囲
+
+現段階の実験では、学習データだけでなく、モデル構成、出力ヘッド、損失、前処理・後処理など複数の条件が同時に変化しています。そのため、仮想データ単独の効果や閉ループ走行性能の向上はまだ主張できません。卒業論文の提出と必要な比較実験が完了するまで、本ページは手法と評価計画を記録するものであり、論文原稿、非公開データセット、モデル重み、未公開の数値結果は公開しません。
