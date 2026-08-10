@@ -12,7 +12,7 @@ Closed-course lane perception needs labeled images from the same camera and cour
 
 ## My contribution
 
-I proposed and implemented the Unity-based virtual lane-data environment, including course reconstruction, virtual-camera setup, and synchronized export of RGB frames and binary lane masks. I also connected the generated outputs to the lane-perception research workflow.
+I proposed using a simulated environment to generate additional training data and implemented the Unity-based virtual lane-data environment, including course reconstruction, virtual-camera setup, and synchronized export of RGB frames and binary lane masks. I also integrated the generated outputs into the lane-perception research workflow.
 
 The paper and presentation are collaborative work; the complete author list is retained wherever the work is referenced.
 

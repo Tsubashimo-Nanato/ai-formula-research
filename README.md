@@ -1,8 +1,8 @@
 # AI Formula Research — Owen Zi-Wen Zhou
 
-This repository collects my public notes and source links for autonomous-driving research in Sophia University's Control Engineering Laboratory using the Honda AI Formula platform.
+This repository collects my public notes and source links for autonomous-driving research in Sophia University's Control Engineering Laboratory for AI Formula, a JSAE/SICE technical challenge supported by Honda R&D.
 
-It is **not** an official Honda or Sophia University repository. Team code is maintained separately by the [Sophia AI Formula Team](https://github.com/Sophia-AI-formula-team).
+It is **not** an official JSAE, SICE, Honda R&D, or Sophia University repository. Team code is maintained separately by the [Sophia AI Formula Team](https://github.com/Sophia-AI-formula-team).
 
 ## Research direction
 
